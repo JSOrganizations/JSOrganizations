@@ -102,12 +102,12 @@
     </a>
   </div>
   <div style="display: inline-block; margin: 10px; text-align: center;">
-    <a href="https://github.com/JSOrganizations/Mukto-Keyboard">
-      <img height="120em" src="https://github-readme-stats.vercel.app/api/pin/?username=JSOrganizations&repo=Mukto-Keyboard&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
+    <a href="https://github.com/JSOrganizations/MuktoEmoji">
+      <img height="120em" src="https://github-readme-stats.vercel.app/api/pin/?username=JSOrganizations&repo=MuktoEmoji&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
     </a>
     <br/>
-    <a href="https://github.com/JSOrganizations/Mukto-Keyboard">
-      <img src="https://komarev.com/ghpvc/?username=JSOrganizations&repo=Mukto-Keyboard&label=Views&color=58a6ff&style=flat-square" alt="Mukto-Keyboard Views" />
+    <a href="https://github.com/JSOrganizations/MuktoEmoji">
+      <img src="https://komarev.com/ghpvc/?username=JSOrganizations&repo=MuktoEmoji&label=Views&color=58a6ff&style=flat-square" alt="MuktoEmoji Views" />
     </a>
   </div>
 </div>
